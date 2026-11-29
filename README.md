@@ -1,6 +1,12 @@
 # Soham Dasgupta
 
-I’m a Computing Science undergraduate at the University of Alberta in Edmonton. At Siemens EDA, I built a retrieval tool for engineering documentation and cut latency from 143 seconds to 9 seconds on the same workload. At IBM Research, I built a data augmentation pipeline for Granite models and evaluated retrieval quality.
+I’m a Computing Science undergraduate at the University of Alberta. I’m interested in using machine learning to answer questions in medicine, science, and security.
+
+- **Stanford:** Worked on neural networks for faster MRI reconstruction at the Magnetic Resonance Systems Research Lab.
+- **NVIDIA AI Lab:** Researched neural operators for reconstructing functional ultrasound images from sparse data.
+- **UMBC:** Collaborated on research using graph neural networks to improve cybersecurity knowledge graphs.
+
+I’ve authored or co-authored six published papers, including first-author work in [JMIR Medical Informatics](https://medinform.jmir.org/2021/10/e32730/) and at [IEEE Big Data](https://doi.org/10.1109/BigData52589.2021.9672062). My engineering work includes evaluating retrieval for IBM Granite models and building an internal document retrieval tool at Siemens EDA.
 
 I’m looking for a Summer 2027 internship in applied ML or software engineering in Canada.
 
