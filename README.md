@@ -41,7 +41,7 @@ I’m looking for a Summer 2027 internship in applied ML or software engineering
 
 ## Selected coursework
 
-**Caltech CS 155 · Machine Learning and Data Mining** · Applied foundational machine learning methods in Python. Selected projects include comparing matrix factorization methods on MovieLens, generating poetry with hidden Markov and recurrent neural models, and visualizing stochastic gradient descent.
+**[Caltech CS 155 · Machine Learning and Data Mining](https://github.com/Soham-2004/caltech-cs155)** · Applied foundational machine learning methods in Python. Selected projects include comparing matrix factorization methods on MovieLens, generating poetry with hidden Markov and recurrent neural models, and visualizing stochastic gradient descent.
 
 ## Currently working on
 
