@@ -8,7 +8,7 @@ I’m a Computing Science undergraduate at the University of Alberta. I’m inte
 
 
 
-- **IBM Research:** Integrated topic-based retrieval into IBM’s Data Prep Kit to build finance and legal datasets for Granite models. Benchmarked retrieval-augmented generation on an expanded RAGBench using Recall@k and mean reciprocal rank.
+- **IBM Research:** Integrated topic-based retrieval into IBM’s Data Prep Kit to build finance and legal datasets for Granite models. Benchmarked retrieval-augmented generation on an expanded RAGBench using Recall@k and mean reciprocal rank. [Browse the upstream Data Prep Kit recipes](https://github.com/data-prep-kit/data-prep-kit/tree/dev/recipes).
 - **Stanford:** Worked on VorGLEAM, a neural network framework for accelerated MRI reconstruction. The project improved reconstruction speed by 30%.
 - **NVIDIA AI Lab:** Researched neural operators for reconstructing functional ultrasound images from sparse measurements. The method improved structural similarity (SSIM) by 25% on brain blood-volume reconstructions.
 - **UMBC:** Collaborated on a graph neural network method for improving cybersecurity knowledge graphs and published the work as first author at IEEE Big Data.
@@ -39,9 +39,13 @@ I’m looking for a Summer 2027 internship in applied ML or software engineering
 
 
 
+## Selected coursework
+
+**Caltech CS 155 · Machine Learning and Data Mining** · Applied foundational machine learning methods in Python. Selected projects include comparing matrix factorization methods on MovieLens, generating poetry with hidden Markov and recurrent neural models, and visualizing stochastic gradient descent.
+
 ## Currently working on
 
 
 
 
-**Nexus OS** · I’m working with the team on the design of a Windows-first, agent-native desktop shell. The goal is to let users organize apps, windows, and workspaces in natural language through a defined set of desktop actions.
+**[Nexus OS](https://github.com/UndergraduateArtificialIntelligenceClub/Nexus-OS)** · I’m working with the team on the design of a Windows-first, agent-native desktop shell. The goal is to let users organize apps, windows, and workspaces in natural language through a defined set of desktop actions.
